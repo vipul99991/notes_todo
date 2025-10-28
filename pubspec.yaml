@@ -1,0 +1,80 @@
+name: notes_todo
+description: A premium notes and todo application with beautiful animations and UX.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI & Animations
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.1
+  lottie: ^3.1.2
+  flutter_animate: ^4.2.0
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # Rich Text & Editing
+  flutter_quill: ^11.5.0
+  flutter_colorpicker: ^1.0.3
+  
+  # Icons & Emojis
+  cupertino_icons: ^1.0.6
+  emoji_picker_flutter: ^2.0.0
+  
+  # Utilities
+  uuid: ^4.1.0
+  intl: ^0.20.2
+  image_picker: ^1.0.4
+  
+  # Notifications & Reminders
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  permission_handler: ^11.3.1
+  
+  # Sharing & Export
+  share_plus: ^10.1.2
+  path_provider: ^2.1.4
+  pdf: ^3.11.1
+  
+  # Statistics & Charts
+  fl_chart: ^0.68.0
+  
+  # Premium UI Components
+  introduction_screen: ^3.1.14
+  animated_text_kit: ^4.2.2
+  shimmer: ^3.0.0
+  liquid_swipe: ^3.1.0
+  
+  # Animations & Gestures
+  flutter_slidable: ^3.0.0
+  dismissible_page: ^1.0.2
+  
+  # Fix for Android namespace issue
+  flutter_keyboard_visibility: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/animations/
+    - assets/images/
+    - assets/icons/
+  
